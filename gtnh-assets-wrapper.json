@@ -7522,7 +7522,7 @@
         },
         "Applied-Energistics-2-NH": {
             "id": "com.github.GTNewHorizons:Applied-Energistics-2-NH:<version>",
-            "latest": "1.0.18",
+            "latest": "1.0.20",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH",
             "versions": {
@@ -7570,9 +7570,17 @@
                     "name": "appliedenergistics2-1.0.18.jar",
                     "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH/releases/download/1.0.18/appliedenergistics2-1.0.18.jar"
                 },
+                "1.0.19": {
+                    "name": "appliedenergistics2-1.0.19.jar",
+                    "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH/releases/download/1.0.19/appliedenergistics2-1.0.19.jar"
+                },
                 "1.0.2": {
                     "name": "appliedenergistics2-1.0.2.jar",
                     "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH/releases/download/1.0.2/appliedenergistics2-1.0.2.jar"
+                },
+                "1.0.20": {
+                    "name": "appliedenergistics2-1.0.20.jar",
+                    "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH/releases/download/1.0.20/appliedenergistics2-1.0.20.jar"
                 },
                 "1.0.3": {
                     "name": "appliedenergistics2-1.0.3.jar",
@@ -11830,7 +11838,7 @@
         },
         "AspectRecipeIndex": {
             "id": "com.github.GTNewHorizons:AspectRecipeIndex:<version>",
-            "latest": "1.2.5",
+            "latest": "1.2.6",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/AspectRecipeIndex",
             "versions": {
@@ -11957,6 +11965,10 @@
                 "1.2.5": {
                     "name": "aspectrecipeindex-1.2.5.jar",
                     "url": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.2.5/aspectrecipeindex-1.2.5.jar"
+                },
+                "1.2.6": {
+                    "name": "aspectrecipeindex-1.2.6.jar",
+                    "url": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.2.6/aspectrecipeindex-1.2.6.jar"
                 }
             }
         },
@@ -14055,7 +14067,7 @@
         },
         "BetterQuesting": {
             "id": "com.github.GTNewHorizons:BetterQuesting:<version>",
-            "latest": "3.9.5-GTNH",
+            "latest": "3.9.6-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/BetterQuesting",
             "versions": {
@@ -14954,6 +14966,10 @@
                 "3.9.5-GTNH": {
                     "name": "BetterQuesting-3.9.5-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/BetterQuesting/releases/download/3.9.5-GTNH/BetterQuesting-3.9.5-GTNH.jar"
+                },
+                "3.9.6-GTNH": {
+                    "name": "BetterQuesting-3.9.6-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/BetterQuesting/releases/download/3.9.6-GTNH/BetterQuesting-3.9.6-GTNH.jar"
                 }
             }
         },
@@ -16087,7 +16103,7 @@
         },
         "BloodMagic": {
             "id": "com.github.GTNewHorizons:BloodMagic:<version>",
-            "latest": "1.10.1",
+            "latest": "1.10.3",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/BloodMagic",
             "versions": {
@@ -16098,6 +16114,14 @@
                 "1.10.1": {
                     "name": "BloodMagic-1.10.1.jar",
                     "url": "https://github.com/GTNewHorizons/BloodMagic/releases/download/1.10.1/BloodMagic-1.10.1.jar"
+                },
+                "1.10.2": {
+                    "name": "BloodMagic-1.10.2.jar",
+                    "url": "https://github.com/GTNewHorizons/BloodMagic/releases/download/1.10.2/BloodMagic-1.10.2.jar"
+                },
+                "1.10.3": {
+                    "name": "BloodMagic-1.10.3.jar",
+                    "url": "https://github.com/GTNewHorizons/BloodMagic/releases/download/1.10.3/BloodMagic-1.10.3.jar"
                 },
                 "1.3.10": {
                     "name": "BloodMagic-1.7.10-1.3.10.jar",
@@ -21864,7 +21888,7 @@
         },
         "Electro-Magic-Tools": {
             "id": "com.github.GTNewHorizons:Electro-Magic-Tools:<version>",
-            "latest": "1.8.2",
+            "latest": "1.8.3",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Electro-Magic-Tools",
             "versions": {
@@ -22347,6 +22371,10 @@
                 "1.8.2": {
                     "name": "EMT-1.8.2.jar",
                     "url": "https://github.com/GTNewHorizons/Electro-Magic-Tools/releases/download/1.8.2/EMT-1.8.2.jar"
+                },
+                "1.8.3": {
+                    "name": "EMT-1.8.3.jar",
+                    "url": "https://github.com/GTNewHorizons/Electro-Magic-Tools/releases/download/1.8.3/EMT-1.8.3.jar"
                 }
             }
         },
@@ -26200,7 +26228,7 @@
         },
         "GT5-Unofficial": {
             "id": "com.github.GTNewHorizons:GT5-Unofficial:<version>",
-            "latest": "5.09.55.50",
+            "latest": "5.09.55.52",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/GT5-Unofficial",
             "versions": {
@@ -37520,6 +37548,14 @@
                     "name": "gregtech-5.09.55.50.jar",
                     "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.50/gregtech-5.09.55.50.jar"
                 },
+                "5.09.55.51": {
+                    "name": "gregtech-5.09.55.51.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.51/gregtech-5.09.55.51.jar"
+                },
+                "5.09.55.52": {
+                    "name": "gregtech-5.09.55.52.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.52/gregtech-5.09.55.52.jar"
+                },
                 "5.09.55.6": {
                     "name": "gregtech-5.09.55.6.jar",
                     "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.6/gregtech-5.09.55.6.jar"
@@ -38744,7 +38780,7 @@
         },
         "GTNHLib": {
             "id": "com.github.GTNewHorizons:GTNHLib:<version>",
-            "latest": "0.12.13",
+            "latest": "0.12.14",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/GTNHLib",
             "versions": {
@@ -39111,6 +39147,10 @@
                 "0.12.13": {
                     "name": "gtnhlib-0.12.13.jar",
                     "url": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.13/gtnhlib-0.12.13.jar"
+                },
+                "0.12.14": {
+                    "name": "gtnhlib-0.12.14.jar",
+                    "url": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.14/gtnhlib-0.12.14.jar"
                 },
                 "0.12.2": {
                     "name": "gtnhlib-0.12.2.jar",
@@ -44961,7 +45001,7 @@
         },
         "Hodgepodge": {
             "id": "com.github.GTNewHorizons:Hodgepodge:<version>",
-            "latest": "2.8.17",
+            "latest": "2.8.18",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Hodgepodge",
             "versions": {
@@ -47592,6 +47632,10 @@
                 "2.8.17": {
                     "name": "hodgepodge-2.8.17.jar",
                     "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.17/hodgepodge-2.8.17.jar"
+                },
+                "2.8.18": {
+                    "name": "hodgepodge-2.8.18.jar",
+                    "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.18/hodgepodge-2.8.18.jar"
                 },
                 "2.8.2": {
                     "name": "hodgepodge-2.8.2.jar",
@@ -52505,7 +52549,7 @@
         },
         "MatterManipulator": {
             "id": "com.github.GTNewHorizons:MatterManipulator:<version>",
-            "latest": "0.2.7-GTNH",
+            "latest": "0.2.8-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/MatterManipulator",
             "versions": {
@@ -53012,6 +53056,10 @@
                 "0.2.7-GTNH": {
                     "name": "matter-manipulator-0.2.7-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/MatterManipulator/releases/download/0.2.7-GTNH/matter-manipulator-0.2.7-GTNH.jar"
+                },
+                "0.2.8-GTNH": {
+                    "name": "matter-manipulator-0.2.8-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/MatterManipulator/releases/download/0.2.8-GTNH/matter-manipulator-0.2.8-GTNH.jar"
                 }
             }
         },
@@ -61645,7 +61693,7 @@
         },
         "NotEnoughItems": {
             "id": "com.github.GTNewHorizons:NotEnoughItems:<version>",
-            "latest": "2.9.24-GTNH",
+            "latest": "2.9.25-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/NotEnoughItems",
             "versions": {
@@ -63781,6 +63829,10 @@
                     "name": "NotEnoughItems-2.9.24-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/NotEnoughItems/releases/download/2.9.24-GTNH/NotEnoughItems-2.9.24-GTNH.jar"
                 },
+                "2.9.25-GTNH": {
+                    "name": "NotEnoughItems-2.9.25-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/NotEnoughItems/releases/download/2.9.25-GTNH/NotEnoughItems-2.9.25-GTNH.jar"
+                },
                 "2.9.3-GTNH": {
                     "name": "NotEnoughItems-2.9.3-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/NotEnoughItems/releases/download/2.9.3-GTNH/NotEnoughItems-2.9.3-GTNH.jar"
@@ -64537,7 +64589,7 @@
         },
         "OpenComputers": {
             "id": "com.github.GTNewHorizons:OpenComputers:<version>",
-            "latest": "1.13.2-GTNH",
+            "latest": "1.13.3-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/OpenComputers",
             "versions": {
@@ -65040,6 +65092,10 @@
                 "1.13.2-GTNH": {
                     "name": "OpenComputers-1.13.2-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/OpenComputers/releases/download/1.13.2-GTNH/OpenComputers-1.13.2-GTNH.jar"
+                },
+                "1.13.3-GTNH": {
+                    "name": "OpenComputers-1.13.3-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/OpenComputers/releases/download/1.13.3-GTNH/OpenComputers-1.13.3-GTNH.jar"
                 },
                 "1.7.4.1": {
                     "name": "OpenComputers-MC1.7.10-1.7.4.1-universal.jar",
@@ -65897,7 +65953,7 @@
         },
         "Postea": {
             "id": "com.github.GTNewHorizons:Postea:<version>",
-            "latest": "1.3.0",
+            "latest": "1.3.1",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Postea",
             "versions": {
@@ -66036,6 +66092,10 @@
                 "1.3.0": {
                     "name": "postea-1.3.0.jar",
                     "url": "https://github.com/GTNewHorizons/Postea/releases/download/1.3.0/postea-1.3.0.jar"
+                },
+                "1.3.1": {
+                    "name": "postea-1.3.1.jar",
+                    "url": "https://github.com/GTNewHorizons/Postea/releases/download/1.3.1/postea-1.3.1.jar"
                 }
             }
         },
@@ -73097,13 +73157,17 @@
         },
         "ThaumicBases": {
             "id": "com.github.GTNewHorizons:ThaumicBases:<version>",
-            "latest": "1.10.0",
+            "latest": "1.10.1",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/ThaumicBases",
             "versions": {
                 "1.10.0": {
                     "name": "Thaumic-Based-1.10.0.jar",
                     "url": "https://github.com/GTNewHorizons/ThaumicBases/releases/download/1.10.0/Thaumic-Based-1.10.0.jar"
+                },
+                "1.10.1": {
+                    "name": "Thaumic-Based-1.10.1.jar",
+                    "url": "https://github.com/GTNewHorizons/ThaumicBases/releases/download/1.10.1/Thaumic-Based-1.10.1.jar"
                 },
                 "1.4.18": {
                     "name": "Thaumic-Based-.1.7.10.1.4.18-0.jar",
@@ -75417,7 +75481,7 @@
         },
         "TinkersConstruct": {
             "id": "com.github.GTNewHorizons:TinkersConstruct:<version>",
-            "latest": "1.15.3-GTNH",
+            "latest": "1.15.5-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/TinkersConstruct",
             "versions": {
@@ -76364,6 +76428,14 @@
                 "1.15.3-GTNH": {
                     "name": "TConstruct-1.15.3-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/TinkersConstruct/releases/download/1.15.3-GTNH/TConstruct-1.15.3-GTNH.jar"
+                },
+                "1.15.4-GTNH": {
+                    "name": "TConstruct-1.15.4-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/TinkersConstruct/releases/download/1.15.4-GTNH/TConstruct-1.15.4-GTNH.jar"
+                },
+                "1.15.5-GTNH": {
+                    "name": "TConstruct-1.15.5-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/TinkersConstruct/releases/download/1.15.5-GTNH/TConstruct-1.15.5-GTNH.jar"
                 },
                 "1.8.9.1-GTNH": {
                     "name": "TConstruct-1.7.10-1.8.9.1-GTNH.jar",
@@ -79033,7 +79105,7 @@
         },
         "WitcheryExtras": {
             "id": "com.github.GTNewHorizons:WitcheryExtras:<version>",
-            "latest": "1.5.1",
+            "latest": "1.5.2",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/WitcheryExtras",
             "versions": {
@@ -79228,6 +79300,10 @@
                 "1.5.1": {
                     "name": "WitcheryExtras-1.5.1.jar",
                     "url": "https://github.com/GTNewHorizons/WitcheryExtras/releases/download/1.5.1/WitcheryExtras-1.5.1.jar"
+                },
+                "1.5.2": {
+                    "name": "WitcheryExtras-1.5.2.jar",
+                    "url": "https://github.com/GTNewHorizons/WitcheryExtras/releases/download/1.5.2/WitcheryExtras-1.5.2.jar"
                 }
             }
         },
