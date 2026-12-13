@@ -7570,7 +7570,7 @@
         },
         "Applied-Energistics-2-NH": {
             "id": "com.github.GTNewHorizons:Applied-Energistics-2-NH:<version>",
-            "latest": "1.0.23",
+            "latest": "1.0.24",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH",
             "versions": {
@@ -7641,6 +7641,10 @@
                 "1.0.23": {
                     "name": "appliedenergistics2-1.0.23.jar",
                     "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH/releases/download/1.0.23/appliedenergistics2-1.0.23.jar"
+                },
+                "1.0.24": {
+                    "name": "appliedenergistics2-1.0.24.jar",
+                    "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH/releases/download/1.0.24/appliedenergistics2-1.0.24.jar"
                 },
                 "1.0.3": {
                     "name": "appliedenergistics2-1.0.3.jar",
@@ -26404,7 +26408,7 @@
         },
         "GT5-Unofficial": {
             "id": "com.github.GTNewHorizons:GT5-Unofficial:<version>",
-            "latest": "5.09.55.72",
+            "latest": "5.09.55.74",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/GT5-Unofficial",
             "versions": {
@@ -37820,6 +37824,14 @@
                     "name": "gregtech-5.09.55.72.jar",
                     "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.72/gregtech-5.09.55.72.jar"
                 },
+                "5.09.55.73": {
+                    "name": "gregtech-5.09.55.73.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.73/gregtech-5.09.55.73.jar"
+                },
+                "5.09.55.74": {
+                    "name": "gregtech-5.09.55.74.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.74/gregtech-5.09.55.74.jar"
+                },
                 "5.09.55.8": {
                     "name": "gregtech-5.09.55.8.jar",
                     "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.8/gregtech-5.09.55.8.jar"
@@ -45037,7 +45049,7 @@
         },
         "Hardcore-Ender-Expansion": {
             "id": "com.github.GTNewHorizons:Hardcore-Ender-Expansion:<version>",
-            "latest": "1.14.4-GTNH",
+            "latest": "1.14.5-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Hardcore-Ender-Expansion",
             "versions": {
@@ -45220,6 +45232,10 @@
                 "1.14.4-GTNH": {
                     "name": "HardcoreEnderExpansion-1.14.4-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/Hardcore-Ender-Expansion/releases/download/1.14.4-GTNH/HardcoreEnderExpansion-1.14.4-GTNH.jar"
+                },
+                "1.14.5-GTNH": {
+                    "name": "HardcoreEnderExpansion-1.14.5-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/Hardcore-Ender-Expansion/releases/download/1.14.5-GTNH/HardcoreEnderExpansion-1.14.5-GTNH.jar"
                 },
                 "1.9.0-GTNH": {
                     "name": "HardcoreEnderExpansion-1.7.10-1.9.0-GTNH.jar",
@@ -51065,7 +51081,7 @@
         },
         "LiquidLogged": {
             "id": "com.github.GTNewHorizons:LiquidLogged:<version>",
-            "latest": "0.2.6",
+            "latest": "0.2.7",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/LiquidLogged",
             "versions": {
@@ -51100,6 +51116,10 @@
                 "0.2.6": {
                     "name": "liquidlogged-0.2.6.jar",
                     "url": "https://github.com/GTNewHorizons/LiquidLogged/releases/download/0.2.6/liquidlogged-0.2.6.jar"
+                },
+                "0.2.7": {
+                    "name": "liquidlogged-0.2.7.jar",
+                    "url": "https://github.com/GTNewHorizons/LiquidLogged/releases/download/0.2.7/liquidlogged-0.2.7.jar"
                 }
             }
         },
@@ -68753,7 +68773,7 @@
         },
         "ServerUtilities": {
             "id": "com.github.GTNewHorizons:ServerUtilities:<version>",
-            "latest": "2.5.11",
+            "latest": "2.5.12",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/ServerUtilities",
             "versions": {
@@ -69672,6 +69692,10 @@
                 "2.5.11": {
                     "name": "ServerUtilities-2.5.11.jar",
                     "url": "https://github.com/GTNewHorizons/ServerUtilities/releases/download/2.5.11/ServerUtilities-2.5.11.jar"
+                },
+                "2.5.12": {
+                    "name": "ServerUtilities-2.5.12.jar",
+                    "url": "https://github.com/GTNewHorizons/ServerUtilities/releases/download/2.5.12/ServerUtilities-2.5.12.jar"
                 },
                 "2.5.2": {
                     "name": "ServerUtilities-2.5.2.jar",
@@ -72461,7 +72485,7 @@
         },
         "TaskNH": {
             "id": "com.github.GTNewHorizons:TaskNH:<version>",
-            "latest": "0.15.4",
+            "latest": "0.16.0",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/TaskNH",
             "versions": {
@@ -72524,6 +72548,10 @@
                 "0.15.4": {
                     "name": "tasknh-0.15.4.jar",
                     "url": "https://github.com/GTNewHorizons/TaskNH/releases/download/0.15.4/tasknh-0.15.4.jar"
+                },
+                "0.16.0": {
+                    "name": "tasknh-0.16.0.jar",
+                    "url": "https://github.com/GTNewHorizons/TaskNH/releases/download/0.16.0/tasknh-0.16.0.jar"
                 },
                 "0.5.0": {
                     "name": "foreman-0.5.0.jar",
