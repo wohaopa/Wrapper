@@ -1,7 +1,7 @@
 {
     "config": {
         "GT-New-Horizons-Modpack": {
-            "latest": "2.10.0-nightly-2026-12-13",
+            "latest": "2.10.0-nightly-2026-12-14",
             "url": "https://github.com/GTNewHorizons/GT-New-Horizons-Modpack",
             "versions": {
                 "2.1.2.3qf-test": {
@@ -235,6 +235,10 @@
                 "2.10.0-nightly-2026-12-13": {
                     "name": "2.10.0-nightly-2026-12-13.zip",
                     "url": "https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/releases/download/2.10.0-nightly-2026-12-13/2.10.0-nightly-2026-12-13.zip"
+                },
+                "2.10.0-nightly-2026-12-14": {
+                    "name": "2.10.0-nightly-2026-12-14.zip",
+                    "url": "https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/releases/download/2.10.0-nightly-2026-12-14/2.10.0-nightly-2026-12-14.zip"
                 },
                 "2.2.0.0": {
                     "name": "2.2.0.0.zip",
@@ -6254,7 +6258,7 @@
         },
         "Angelica": {
             "id": "com.github.GTNewHorizons:Angelica:<version>",
-            "latest": "2.2.53",
+            "latest": "2.2.54",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Angelica",
             "versions": {
@@ -7333,6 +7337,10 @@
                 "2.2.53": {
                     "name": "angelica-2.2.53.jar",
                     "url": "https://github.com/GTNewHorizons/Angelica/releases/download/2.2.53/angelica-2.2.53.jar"
+                },
+                "2.2.54": {
+                    "name": "angelica-2.2.54.jar",
+                    "url": "https://github.com/GTNewHorizons/Angelica/releases/download/2.2.54/angelica-2.2.54.jar"
                 },
                 "2.2.6": {
                     "name": "angelica-2.2.6.jar",
@@ -16855,7 +16863,7 @@
         },
         "Botania": {
             "id": "com.github.GTNewHorizons:Botania:<version>",
-            "latest": "1.14.4-GTNH",
+            "latest": "1.14.5-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Botania",
             "versions": {
@@ -17266,6 +17274,10 @@
                 "1.14.4-GTNH": {
                     "name": "Botania-1.14.4-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/Botania/releases/download/1.14.4-GTNH/Botania-1.14.4-GTNH.jar"
+                },
+                "1.14.5-GTNH": {
+                    "name": "Botania-1.14.5-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/Botania/releases/download/1.14.5-GTNH/Botania-1.14.5-GTNH.jar"
                 },
                 "1.9.0-GTNH": {
                     "name": "Botania-1.7.10-1.9.0-GTNH.jar",
@@ -19420,7 +19432,7 @@
         },
         "Controlling": {
             "id": "com.github.GTNewHorizons:Controlling:<version>",
-            "latest": "2.2.2",
+            "latest": "2.2.3",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Controlling",
             "versions": {
@@ -19503,6 +19515,10 @@
                 "2.2.2": {
                     "name": "controlling-2.2.2.jar",
                     "url": "https://github.com/GTNewHorizons/Controlling/releases/download/2.2.2/controlling-2.2.2.jar"
+                },
+                "2.2.3": {
+                    "name": "controlling-2.2.3.jar",
+                    "url": "https://github.com/GTNewHorizons/Controlling/releases/download/2.2.3/controlling-2.2.3.jar"
                 }
             }
         },
@@ -26548,7 +26564,7 @@
         },
         "GT5-Unofficial": {
             "id": "com.github.GTNewHorizons:GT5-Unofficial:<version>",
-            "latest": "5.09.55.77",
+            "latest": "5.09.55.78",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/GT5-Unofficial",
             "versions": {
@@ -37992,6 +38008,10 @@
                     "name": "gregtech-5.09.55.77.jar",
                     "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.77/gregtech-5.09.55.77.jar"
                 },
+                "5.09.55.78": {
+                    "name": "gregtech-5.09.55.78.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.78/gregtech-5.09.55.78.jar"
+                },
                 "5.09.55.8": {
                     "name": "gregtech-5.09.55.8.jar",
                     "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.8/gregtech-5.09.55.8.jar"
@@ -44929,7 +44949,7 @@
         },
         "GuideNH": {
             "id": "com.github.GTNewHorizons:GuideNH:<version>",
-            "latest": "1.4.15",
+            "latest": "1.4.16",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/GuideNH",
             "versions": {
@@ -45201,6 +45221,10 @@
                     "name": "guidenh-1.4.15.jar",
                     "url": "https://github.com/GTNewHorizons/GuideNH/releases/download/1.4.15/guidenh-1.4.15.jar"
                 },
+                "1.4.16": {
+                    "name": "guidenh-1.4.16.jar",
+                    "url": "https://github.com/GTNewHorizons/GuideNH/releases/download/1.4.16/guidenh-1.4.16.jar"
+                },
                 "1.4.2": {
                     "name": "guidenh-1.4.2.jar",
                     "url": "https://github.com/GTNewHorizons/GuideNH/releases/download/1.4.2/guidenh-1.4.2.jar"
@@ -45237,7 +45261,7 @@
         },
         "Hardcore-Ender-Expansion": {
             "id": "com.github.GTNewHorizons:Hardcore-Ender-Expansion:<version>",
-            "latest": "1.14.5-GTNH",
+            "latest": "1.14.6-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Hardcore-Ender-Expansion",
             "versions": {
@@ -45432,6 +45456,10 @@
                 "1.14.5-GTNH": {
                     "name": "HardcoreEnderExpansion-1.14.5-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/Hardcore-Ender-Expansion/releases/download/1.14.5-GTNH/HardcoreEnderExpansion-1.14.5-GTNH.jar"
+                },
+                "1.14.6-GTNH": {
+                    "name": "HardcoreEnderExpansion-1.14.6-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/Hardcore-Ender-Expansion/releases/download/1.14.6-GTNH/HardcoreEnderExpansion-1.14.6-GTNH.jar"
                 },
                 "1.9.0-GTNH": {
                     "name": "HardcoreEnderExpansion-1.7.10-1.9.0-GTNH.jar",
@@ -56533,7 +56561,7 @@
         },
         "Nei-Recipe-Panels": {
             "id": "com.github.GTNewHorizons:Nei-Recipe-Panels:<version>",
-            "latest": "1.0.2",
+            "latest": "1.0.3",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Nei-Recipe-Panels",
             "versions": {
@@ -56552,6 +56580,10 @@
                 "1.0.2": {
                     "name": "nei-recipe-panels-1.0.2.jar",
                     "url": "https://github.com/GTNewHorizons/Nei-Recipe-Panels/releases/download/1.0.2/nei-recipe-panels-1.0.2.jar"
+                },
+                "1.0.3": {
+                    "name": "nei-recipe-panels-1.0.3.jar",
+                    "url": "https://github.com/GTNewHorizons/Nei-Recipe-Panels/releases/download/1.0.3/nei-recipe-panels-1.0.3.jar"
                 }
             }
         },
@@ -56613,7 +56645,7 @@
         },
         "NewHorizonsCoreMod": {
             "id": "com.github.GTNewHorizons:NewHorizonsCoreMod:<version>",
-            "latest": "2.10.25",
+            "latest": "2.10.26",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod",
             "versions": {
@@ -57940,6 +57972,10 @@
                 "2.10.25": {
                     "name": "GTNewHorizonsCoreMod-2.10.25.jar",
                     "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.25/GTNewHorizonsCoreMod-2.10.25.jar"
+                },
+                "2.10.26": {
+                    "name": "GTNewHorizonsCoreMod-2.10.26.jar",
+                    "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.26/GTNewHorizonsCoreMod-2.10.26.jar"
                 },
                 "2.10.3": {
                     "name": "GTNewHorizonsCoreMod-2.10.3.jar",
@@ -75505,7 +75541,7 @@
         },
         "ThaumicTinkerer": {
             "id": "com.github.GTNewHorizons:ThaumicTinkerer:<version>",
-            "latest": "2.13.7",
+            "latest": "2.13.8",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/ThaumicTinkerer",
             "versions": {
@@ -75808,6 +75844,10 @@
                 "2.13.7": {
                     "name": "ThaumicTinkerer-2.13.7.jar",
                     "url": "https://github.com/GTNewHorizons/ThaumicTinkerer/releases/download/2.13.7/ThaumicTinkerer-2.13.7.jar"
+                },
+                "2.13.8": {
+                    "name": "ThaumicTinkerer-2.13.8.jar",
+                    "url": "https://github.com/GTNewHorizons/ThaumicTinkerer/releases/download/2.13.8/ThaumicTinkerer-2.13.8.jar"
                 },
                 "2.5.541": {
                     "name": "ThaumicTinkerer-2.5-1.7.10-541GTNH.jar",
@@ -80257,7 +80297,7 @@
         },
         "WitchingGadgets": {
             "id": "com.github.GTNewHorizons:WitchingGadgets:<version>",
-            "latest": "1.9.6-GTNH",
+            "latest": "1.9.7-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/WitchingGadgets",
             "versions": {
@@ -80864,6 +80904,10 @@
                 "1.9.6-GTNH": {
                     "name": "WitchingGadgets-1.9.6-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/WitchingGadgets/releases/download/1.9.6-GTNH/WitchingGadgets-1.9.6-GTNH.jar"
+                },
+                "1.9.7-GTNH": {
+                    "name": "WitchingGadgets-1.9.7-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/WitchingGadgets/releases/download/1.9.7-GTNH/WitchingGadgets-1.9.7-GTNH.jar"
                 }
             }
         },
