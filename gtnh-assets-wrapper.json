@@ -1,7 +1,7 @@
 {
     "config": {
         "GT-New-Horizons-Modpack": {
-            "latest": "2.10.0-nightly-2026-12-15",
+            "latest": "2.10.0-nightly-2026-12-16",
             "url": "https://github.com/GTNewHorizons/GT-New-Horizons-Modpack",
             "versions": {
                 "2.1.2.3qf-test": {
@@ -243,6 +243,10 @@
                 "2.10.0-nightly-2026-12-15": {
                     "name": "2.10.0-nightly-2026-12-15.zip",
                     "url": "https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/releases/download/2.10.0-nightly-2026-12-15/2.10.0-nightly-2026-12-15.zip"
+                },
+                "2.10.0-nightly-2026-12-16": {
+                    "name": "2.10.0-nightly-2026-12-16.zip",
+                    "url": "https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/releases/download/2.10.0-nightly-2026-12-16/2.10.0-nightly-2026-12-16.zip"
                 },
                 "2.2.0.0": {
                     "name": "2.2.0.0.zip",
@@ -6262,7 +6266,7 @@
         },
         "Angelica": {
             "id": "com.github.GTNewHorizons:Angelica:<version>",
-            "latest": "2.2.54",
+            "latest": "2.2.55",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Angelica",
             "versions": {
@@ -7346,6 +7350,10 @@
                     "name": "angelica-2.2.54.jar",
                     "url": "https://github.com/GTNewHorizons/Angelica/releases/download/2.2.54/angelica-2.2.54.jar"
                 },
+                "2.2.55": {
+                    "name": "angelica-2.2.55.jar",
+                    "url": "https://github.com/GTNewHorizons/Angelica/releases/download/2.2.55/angelica-2.2.55.jar"
+                },
                 "2.2.6": {
                     "name": "angelica-2.2.6.jar",
                     "url": "https://github.com/GTNewHorizons/Angelica/releases/download/2.2.6/angelica-2.2.6.jar"
@@ -7606,7 +7614,7 @@
         },
         "Applied-Energistics-2-NH": {
             "id": "com.github.GTNewHorizons:Applied-Energistics-2-NH:<version>",
-            "latest": "1.0.24",
+            "latest": "1.0.26",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH",
             "versions": {
@@ -7681,6 +7689,14 @@
                 "1.0.24": {
                     "name": "appliedenergistics2-1.0.24.jar",
                     "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH/releases/download/1.0.24/appliedenergistics2-1.0.24.jar"
+                },
+                "1.0.25": {
+                    "name": "appliedenergistics2-1.0.25.jar",
+                    "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH/releases/download/1.0.25/appliedenergistics2-1.0.25.jar"
+                },
+                "1.0.26": {
+                    "name": "appliedenergistics2-1.0.26.jar",
+                    "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH/releases/download/1.0.26/appliedenergistics2-1.0.26.jar"
                 },
                 "1.0.3": {
                     "name": "appliedenergistics2-1.0.3.jar",
@@ -13559,7 +13575,7 @@
         },
         "BetterBuildersWands": {
             "id": "com.github.GTNewHorizons:BetterBuildersWands:<version>",
-            "latest": "0.14.0-GTNH",
+            "latest": "0.14.1-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/BetterBuildersWands",
             "versions": {
@@ -13638,6 +13654,10 @@
                 "0.14.0-GTNH": {
                     "name": "BetterBuildersWands-0.14.0-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/BetterBuildersWands/releases/download/0.14.0-GTNH/BetterBuildersWands-0.14.0-GTNH.jar"
+                },
+                "0.14.1-GTNH": {
+                    "name": "BetterBuildersWands-0.14.1-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/BetterBuildersWands/releases/download/0.14.1-GTNH/BetterBuildersWands-0.14.1-GTNH.jar"
                 },
                 "0.9.0-GTNH": {
                     "name": "BetterBuildersWands-1.7.10-0.9.0-GTNH.jar",
@@ -14203,7 +14223,7 @@
         },
         "BetterQuesting": {
             "id": "com.github.GTNewHorizons:BetterQuesting:<version>",
-            "latest": "3.10.0-GTNH",
+            "latest": "3.10.1-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/BetterQuesting",
             "versions": {
@@ -14318,6 +14338,10 @@
                 "3.10.0-GTNH": {
                     "name": "BetterQuesting-3.10.0-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/BetterQuesting/releases/download/3.10.0-GTNH/BetterQuesting-3.10.0-GTNH.jar"
+                },
+                "3.10.1-GTNH": {
+                    "name": "BetterQuesting-3.10.1-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/BetterQuesting/releases/download/3.10.1-GTNH/BetterQuesting-3.10.1-GTNH.jar"
                 },
                 "3.2.0-GTNH-pre": {
                     "name": "BetterQuesting-3.2.0-GTNH-pre.jar",
@@ -15183,7 +15207,7 @@
         },
         "Binnie": {
             "id": "com.github.GTNewHorizons:Binnie:<version>",
-            "latest": "2.7.2",
+            "latest": "2.7.3",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Binnie",
             "versions": {
@@ -15726,6 +15750,10 @@
                 "2.7.2": {
                     "name": "binnie-mods-2.7.2.jar",
                     "url": "https://github.com/GTNewHorizons/Binnie/releases/download/2.7.2/binnie-mods-2.7.2.jar"
+                },
+                "2.7.3": {
+                    "name": "binnie-mods-2.7.3.jar",
+                    "url": "https://github.com/GTNewHorizons/Binnie/releases/download/2.7.3/binnie-mods-2.7.3.jar"
                 }
             }
         },
@@ -19448,7 +19476,7 @@
         },
         "Controlling": {
             "id": "com.github.GTNewHorizons:Controlling:<version>",
-            "latest": "2.2.3",
+            "latest": "2.2.4",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Controlling",
             "versions": {
@@ -19535,6 +19563,10 @@
                 "2.2.3": {
                     "name": "controlling-2.2.3.jar",
                     "url": "https://github.com/GTNewHorizons/Controlling/releases/download/2.2.3/controlling-2.2.3.jar"
+                },
+                "2.2.4": {
+                    "name": "controlling-2.2.4.jar",
+                    "url": "https://github.com/GTNewHorizons/Controlling/releases/download/2.2.4/controlling-2.2.4.jar"
                 }
             }
         },
@@ -24164,7 +24196,7 @@
         },
         "Et-Futurum-Requiem": {
             "id": "com.github.GTNewHorizons:Et-Futurum-Requiem:<version>",
-            "latest": "2.7.9-GTNH",
+            "latest": "2.7.10-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Et-Futurum-Requiem",
             "versions": {
@@ -24551,6 +24583,10 @@
                 "2.7.1-GTNH": {
                     "name": "etfuturum-2.7.1-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/Et-Futurum-Requiem/releases/download/2.7.1-GTNH/etfuturum-2.7.1-GTNH.jar"
+                },
+                "2.7.10-GTNH": {
+                    "name": "etfuturum-2.7.10-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/Et-Futurum-Requiem/releases/download/2.7.10-GTNH/etfuturum-2.7.10-GTNH.jar"
                 },
                 "2.7.2-GTNH": {
                     "name": "etfuturum-2.7.2-GTNH.jar",
@@ -26588,7 +26624,7 @@
         },
         "GT5-Unofficial": {
             "id": "com.github.GTNewHorizons:GT5-Unofficial:<version>",
-            "latest": "5.09.55.81",
+            "latest": "5.09.55.84",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/GT5-Unofficial",
             "versions": {
@@ -38052,6 +38088,18 @@
                     "name": "gregtech-5.09.55.81.jar",
                     "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.81/gregtech-5.09.55.81.jar"
                 },
+                "5.09.55.82": {
+                    "name": "gregtech-5.09.55.82.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.82/gregtech-5.09.55.82.jar"
+                },
+                "5.09.55.83": {
+                    "name": "gregtech-5.09.55.83.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.83/gregtech-5.09.55.83.jar"
+                },
+                "5.09.55.84": {
+                    "name": "gregtech-5.09.55.84.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.84/gregtech-5.09.55.84.jar"
+                },
                 "5.09.55.9": {
                     "name": "gregtech-5.09.55.9.jar",
                     "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.9/gregtech-5.09.55.9.jar"
@@ -39220,7 +39268,7 @@
         },
         "GTNHExtLib": {
             "id": "com.github.GTNewHorizons:GTNHExtLib:<version>",
-            "latest": "1.1.2",
+            "latest": "1.1.3",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/GTNHExtLib",
             "versions": {
@@ -39267,12 +39315,16 @@
                 "1.1.2": {
                     "name": "gtnhextlib-1.1.2.jar",
                     "url": "https://github.com/GTNewHorizons/GTNHExtLib/releases/download/1.1.2/gtnhextlib-1.1.2.jar"
+                },
+                "1.1.3": {
+                    "name": "gtnhextlib-1.1.3.jar",
+                    "url": "https://github.com/GTNewHorizons/GTNHExtLib/releases/download/1.1.3/gtnhextlib-1.1.3.jar"
                 }
             }
         },
         "GTNHLib": {
             "id": "com.github.GTNewHorizons:GTNHLib:<version>",
-            "latest": "0.12.18",
+            "latest": "0.12.19",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/GTNHLib",
             "versions": {
@@ -39667,6 +39719,10 @@
                 "0.12.18": {
                     "name": "gtnhlib-0.12.18.jar",
                     "url": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.18/gtnhlib-0.12.18.jar"
+                },
+                "0.12.19": {
+                    "name": "gtnhlib-0.12.19.jar",
+                    "url": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.19/gtnhlib-0.12.19.jar"
                 },
                 "0.12.2": {
                     "name": "gtnhlib-0.12.2.jar",
@@ -45581,7 +45637,7 @@
         },
         "Hodgepodge": {
             "id": "com.github.GTNewHorizons:Hodgepodge:<version>",
-            "latest": "2.8.24",
+            "latest": "2.8.26",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Hodgepodge",
             "versions": {
@@ -48252,6 +48308,14 @@
                 "2.8.24": {
                     "name": "hodgepodge-2.8.24.jar",
                     "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.24/hodgepodge-2.8.24.jar"
+                },
+                "2.8.25": {
+                    "name": "hodgepodge-2.8.25.jar",
+                    "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.25/hodgepodge-2.8.25.jar"
+                },
+                "2.8.26": {
+                    "name": "hodgepodge-2.8.26.jar",
+                    "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.26/hodgepodge-2.8.26.jar"
                 },
                 "2.8.3": {
                     "name": "hodgepodge-2.8.3.jar",
@@ -70365,7 +70429,7 @@
         },
         "SpecialMobs": {
             "id": "com.github.GTNewHorizons:SpecialMobs:<version>",
-            "latest": "3.8.1",
+            "latest": "3.8.2",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/SpecialMobs",
             "versions": {
@@ -70508,6 +70572,10 @@
                 "3.8.1": {
                     "name": "SpecialMobs-3.8.1.jar",
                     "url": "https://github.com/GTNewHorizons/SpecialMobs/releases/download/3.8.1/SpecialMobs-3.8.1.jar"
+                },
+                "3.8.2": {
+                    "name": "SpecialMobs-3.8.2.jar",
+                    "url": "https://github.com/GTNewHorizons/SpecialMobs/releases/download/3.8.2/SpecialMobs-3.8.2.jar"
                 }
             }
         },
@@ -76469,7 +76537,7 @@
         },
         "TinkersConstruct": {
             "id": "com.github.GTNewHorizons:TinkersConstruct:<version>",
-            "latest": "1.15.9-GTNH",
+            "latest": "1.15.10-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/TinkersConstruct",
             "versions": {
@@ -77416,6 +77484,10 @@
                 "1.15.1-GTNH": {
                     "name": "TConstruct-1.15.1-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/TinkersConstruct/releases/download/1.15.1-GTNH/TConstruct-1.15.1-GTNH.jar"
+                },
+                "1.15.10-GTNH": {
+                    "name": "TConstruct-1.15.10-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/TinkersConstruct/releases/download/1.15.10-GTNH/TConstruct-1.15.10-GTNH.jar"
                 },
                 "1.15.2-GTNH": {
                     "name": "TConstruct-1.15.2-GTNH.jar",
@@ -83590,7 +83662,7 @@
         },
         "twilightforest": {
             "id": "com.github.GTNewHorizons:twilightforest:<version>",
-            "latest": "2.8.6",
+            "latest": "2.8.8",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/twilightforest",
             "versions": {
@@ -84125,6 +84197,14 @@
                 "2.8.6": {
                     "name": "TwilightForest-2.8.6.jar",
                     "url": "https://github.com/GTNewHorizons/twilightforest/releases/download/2.8.6/TwilightForest-2.8.6.jar"
+                },
+                "2.8.7": {
+                    "name": "TwilightForest-2.8.7.jar",
+                    "url": "https://github.com/GTNewHorizons/twilightforest/releases/download/2.8.7/TwilightForest-2.8.7.jar"
+                },
+                "2.8.8": {
+                    "name": "TwilightForest-2.8.8.jar",
+                    "url": "https://github.com/GTNewHorizons/twilightforest/releases/download/2.8.8/TwilightForest-2.8.8.jar"
                 }
             }
         },
