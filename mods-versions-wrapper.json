@@ -1255,7 +1255,9 @@
             "1.0.23",
             "1.0.24",
             "1.0.25",
-            "1.0.26"
+            "1.0.26",
+            "1.0.27",
+            "1.0.28"
         ]
     },
     {
@@ -2239,7 +2241,8 @@
             "rv3-beta-1105-GTNH",
             "rv3-beta-1106-GTNH",
             "rv3-beta-1107-GTNH",
-            "rv3-beta-1108-GTNH"
+            "rv3-beta-1108-GTNH",
+            "rv3-beta-1109-GTNH"
         ]
     },
     {
@@ -2372,7 +2375,9 @@
             "1.2.6",
             "1.2.7",
             "1.2.8",
-            "1.2.9"
+            "1.2.9",
+            "1.2.10",
+            "1.2.11"
         ]
     },
     {
@@ -2937,7 +2942,8 @@
             "1.7.17-GTNH",
             "1.7.18-GTNH",
             "1.7.19-GTNH",
-            "1.8.0-GTNH"
+            "1.8.0-GTNH",
+            "1.8.1-GTNH"
         ]
     },
     {
@@ -4360,7 +4366,8 @@
             "1.4.24",
             "1.5.0",
             "1.5.1",
-            "1.5.2"
+            "1.5.2",
+            "1.5.3"
         ]
     },
     {
@@ -9974,7 +9981,15 @@
             "5.09.55.84",
             "5.09.55.85",
             "5.09.55.86",
-            "5.09.55.87"
+            "5.09.55.87",
+            "5.09.55.88",
+            "5.09.55.89",
+            "5.09.55.90-pre",
+            "5.09.55.91",
+            "5.09.55.92-pre",
+            "5.09.55.93",
+            "5.09.55.94-pre",
+            "5.09.55.95-pre"
         ]
     },
     {
@@ -10636,7 +10651,8 @@
             "0.12.17",
             "0.12.18",
             "0.12.19",
-            "0.12.20"
+            "0.12.20",
+            "0.12.21"
         ]
     },
     {
@@ -12969,7 +12985,8 @@
             "0.2.5",
             "0.2.6",
             "0.2.7",
-            "0.3.0"
+            "0.3.0",
+            "0.3.1"
         ]
     },
     {
@@ -13083,7 +13100,8 @@
             "1.7.12",
             "1.7.13",
             "1.7.14",
-            "1.7.15"
+            "1.7.15",
+            "1.7.16"
         ]
     },
     {
@@ -13468,7 +13486,8 @@
             "3.0.41",
             "3.0.42",
             "3.1.0",
-            "3.1.1"
+            "3.1.1",
+            "3.1.2"
         ]
     },
     {
@@ -16031,7 +16050,10 @@
             "2.10.23",
             "2.10.24",
             "2.10.25",
-            "2.10.26"
+            "2.10.26",
+            "2.10.27-pre",
+            "2.10.28",
+            "2.10.29-pre"
         ]
     },
     {
@@ -16752,7 +16774,10 @@
             "2.9.29-GTNH",
             "2.9.30-GTNH",
             "2.9.31-GTNH",
-            "2.9.32-GTNH"
+            "2.9.32-GTNH",
+            "2.9.33-GTNH",
+            "2.9.34-GTNH",
+            "2.9.35-GTNH"
         ]
     },
     {
@@ -17928,7 +17953,9 @@
             "1.1.69-GTNH",
             "1.1.70-GTNH",
             "1.1.71-GTNH",
-            "1.1.72-GTNH"
+            "1.1.72-GTNH",
+            "1.1.73-GTNH",
+            "1.1.74-GTNH"
         ]
     },
     {
@@ -18404,7 +18431,8 @@
             "3.7.10",
             "3.8.0",
             "3.8.1",
-            "3.8.2"
+            "3.8.2",
+            "3.8.3"
         ]
     },
     {
@@ -19347,7 +19375,9 @@
             "1.0.1",
             "1.0.2",
             "1.0.3",
-            "1.1.0"
+            "1.1.0",
+            "1.1.1",
+            "1.1.2"
         ]
     },
     {
@@ -20716,8 +20746,18 @@
         ]
     },
     {
+        "name": "UtilitiesInExcess",
+        "path": "version/302_UtilitiesInExcess.json",
+        "versions": [
+            "1.0.0-alpha01",
+            "1.0.0-alpha02",
+            "1.0.0",
+            "1.0.1"
+        ]
+    },
+    {
         "name": "VendingMachine",
-        "path": "version/302_VendingMachine.json",
+        "path": "version/303_VendingMachine.json",
         "versions": [
             "0.4.1",
             "0.4.2",
@@ -20839,7 +20879,7 @@
     },
     {
         "name": "VillageNames",
-        "path": "version/303_VillageNames.json",
+        "path": "version/304_VillageNames.json",
         "versions": [
             "4.5.0-GTNH-pre",
             "4.5.1-GTNH",
@@ -20871,7 +20911,7 @@
     },
     {
         "name": "VisualProspecting",
-        "path": "version/304_VisualProspecting.json",
+        "path": "version/305_VisualProspecting.json",
         "versions": [
             "1.0.22b",
             "1.0.24b",
@@ -20998,7 +21038,7 @@
     },
     {
         "name": "waila",
-        "path": "version/305_waila.json",
+        "path": "version/306_waila.json",
         "versions": [
             "1.5.12",
             "1.5.13",
@@ -21087,7 +21127,7 @@
     },
     {
         "name": "WailaHarvestability",
-        "path": "version/306_WailaHarvestability.json",
+        "path": "version/307_WailaHarvestability.json",
         "versions": [
             "1.1.7-gtnh",
             "1.1.8-gtnh",
@@ -21107,7 +21147,7 @@
     },
     {
         "name": "WAILAPlugins",
-        "path": "version/307_WAILAPlugins.json",
+        "path": "version/308_WAILAPlugins.json",
         "versions": [
             "0.2.1",
             "0.2.2",
@@ -21133,7 +21173,7 @@
     },
     {
         "name": "WanionLib",
-        "path": "version/308_WanionLib.json",
+        "path": "version/309_WanionLib.json",
         "versions": [
             "1.8.1",
             "1.8.2",
@@ -21147,7 +21187,7 @@
     },
     {
         "name": "WarpTheory",
-        "path": "version/309_WarpTheory.json",
+        "path": "version/310_WarpTheory.json",
         "versions": [
             "1.0k-dev",
             "1.0l-Dev",
@@ -21202,7 +21242,7 @@
     },
     {
         "name": "WAWLA",
-        "path": "version/310_WAWLA.json",
+        "path": "version/311_WAWLA.json",
         "versions": [
             "1.1.0-GTNH",
             "1.1.1-GTNH",
@@ -21222,7 +21262,7 @@
     },
     {
         "name": "WirelessCraftingTerminal",
-        "path": "version/311_WirelessCraftingTerminal.json",
+        "path": "version/312_WirelessCraftingTerminal.json",
         "versions": [
             "1.8.8.1",
             "1.8.8.2",
@@ -21279,7 +21319,7 @@
     },
     {
         "name": "WirelessRedstone-CBE",
-        "path": "version/312_WirelessRedstone-CBE.json",
+        "path": "version/313_WirelessRedstone-CBE.json",
         "versions": [
             "1.4.2",
             "1.4.3",
@@ -21314,14 +21354,14 @@
     },
     {
         "name": "Witchery",
-        "path": "version/313_Witchery.json",
+        "path": "version/314_Witchery.json",
         "versions": [
             "0.24.1"
         ]
     },
     {
         "name": "WitcheryExtras",
-        "path": "version/314_WitcheryExtras.json",
+        "path": "version/315_WitcheryExtras.json",
         "versions": [
             "1.1.3",
             "1.1.4",
@@ -21378,7 +21418,7 @@
     },
     {
         "name": "WitchingGadgets",
-        "path": "version/315_WitchingGadgets.json",
+        "path": "version/316_WitchingGadgets.json",
         "versions": [
             "1.2.9j",
             "1.2.9k",
@@ -21536,7 +21576,7 @@
     },
     {
         "name": "Yamcl",
-        "path": "version/316_Yamcl.json",
+        "path": "version/317_Yamcl.json",
         "versions": [
             "0.5.81",
             "0.5.84",
@@ -21552,7 +21592,7 @@
     },
     {
         "name": "Ztones",
-        "path": "version/317_Ztones.json",
+        "path": "version/318_Ztones.json",
         "versions": [
             "2.2.2"
         ]

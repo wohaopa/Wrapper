@@ -1,7 +1,7 @@
 {
     "config": {
         "GT-New-Horizons-Modpack": {
-            "latest": "2.10.0-nightly-2026-12-17",
+            "latest": "2.10.0-nightly-2026-12-20-pre",
             "url": "https://github.com/GTNewHorizons/GT-New-Horizons-Modpack",
             "versions": {
                 "2.1.2.3qf-test": {
@@ -251,6 +251,26 @@
                 "2.10.0-nightly-2026-12-17": {
                     "name": "2.10.0-nightly-2026-12-17.zip",
                     "url": "https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/releases/download/2.10.0-nightly-2026-12-17/2.10.0-nightly-2026-12-17.zip"
+                },
+                "2.10.0-nightly-2026-12-19": {
+                    "name": "2.10.0-nightly-2026-12-19.zip",
+                    "url": "https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/releases/download/2.10.0-nightly-2026-12-19/2.10.0-nightly-2026-12-19.zip"
+                },
+                "2.10.0-nightly-2026-12-19-02-pre": {
+                    "name": "2.10.0-nightly-2026-12-19-02-pre.zip",
+                    "url": "https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/releases/download/2.10.0-nightly-2026-12-19-02-pre/2.10.0-nightly-2026-12-19-02-pre.zip"
+                },
+                "2.10.0-nightly-2026-12-19-03": {
+                    "name": "2.10.0-nightly-2026-12-19-03.zip",
+                    "url": "https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/releases/download/2.10.0-nightly-2026-12-19-03/2.10.0-nightly-2026-12-19-03.zip"
+                },
+                "2.10.0-nightly-2026-12-19-04-pre": {
+                    "name": "2.10.0-nightly-2026-12-19-04-pre.zip",
+                    "url": "https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/releases/download/2.10.0-nightly-2026-12-19-04-pre/2.10.0-nightly-2026-12-19-04-pre.zip"
+                },
+                "2.10.0-nightly-2026-12-20-pre": {
+                    "name": "2.10.0-nightly-2026-12-20-pre.zip",
+                    "url": "https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/releases/download/2.10.0-nightly-2026-12-20-pre/2.10.0-nightly-2026-12-20-pre.zip"
                 },
                 "2.2.0.0": {
                     "name": "2.2.0.0.zip",
@@ -7634,7 +7654,7 @@
         },
         "Applied-Energistics-2-NH": {
             "id": "com.github.GTNewHorizons:Applied-Energistics-2-NH:<version>",
-            "latest": "1.0.26",
+            "latest": "1.0.28",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH",
             "versions": {
@@ -7718,6 +7738,14 @@
                     "name": "appliedenergistics2-1.0.26.jar",
                     "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH/releases/download/1.0.26/appliedenergistics2-1.0.26.jar"
                 },
+                "1.0.27": {
+                    "name": "appliedenergistics2-1.0.27.jar",
+                    "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH/releases/download/1.0.27/appliedenergistics2-1.0.27.jar"
+                },
+                "1.0.28": {
+                    "name": "appliedenergistics2-1.0.28.jar",
+                    "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH/releases/download/1.0.28/appliedenergistics2-1.0.28.jar"
+                },
                 "1.0.3": {
                     "name": "appliedenergistics2-1.0.3.jar",
                     "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH/releases/download/1.0.3/appliedenergistics2-1.0.3.jar"
@@ -7750,7 +7778,7 @@
         },
         "Applied-Energistics-2-Unofficial": {
             "id": "com.github.GTNewHorizons:Applied-Energistics-2-Unofficial:<version>",
-            "latest": "rv3-beta-1108-GTNH",
+            "latest": "rv3-beta-1109-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-Unofficial",
             "versions": {
@@ -8233,6 +8261,10 @@
                 "rv3-beta-1108-GTNH": {
                     "name": "appliedenergistics2-rv3-beta-1108-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-Unofficial/releases/download/rv3-beta-1108-GTNH/appliedenergistics2-rv3-beta-1108-GTNH.jar"
+                },
+                "rv3-beta-1109-GTNH": {
+                    "name": "appliedenergistics2-rv3-beta-1109-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-Unofficial/releases/download/rv3-beta-1109-GTNH/appliedenergistics2-rv3-beta-1109-GTNH.jar"
                 },
                 "rv3-beta-111-GTNH": {
                     "name": "appliedenergistics2-1.7.10-rv3-beta-111-GTNH.jar",
@@ -11986,7 +12018,7 @@
         },
         "AspectRecipeIndex": {
             "id": "com.github.GTNewHorizons:AspectRecipeIndex:<version>",
-            "latest": "1.2.9",
+            "latest": "1.2.11",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/AspectRecipeIndex",
             "versions": {
@@ -12101,6 +12133,14 @@
                 "1.2.1": {
                     "name": "aspectrecipeindex-1.2.1.jar",
                     "url": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.2.1/aspectrecipeindex-1.2.1.jar"
+                },
+                "1.2.10": {
+                    "name": "aspectrecipeindex-1.2.10.jar",
+                    "url": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.2.10/aspectrecipeindex-1.2.10.jar"
+                },
+                "1.2.11": {
+                    "name": "aspectrecipeindex-1.2.11.jar",
+                    "url": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.2.11/aspectrecipeindex-1.2.11.jar"
                 },
                 "1.2.2": {
                     "name": "aspectrecipeindex-1.2.2.jar",
@@ -13835,7 +13875,7 @@
         },
         "BetterLoadingScreen": {
             "id": "com.github.GTNewHorizons:BetterLoadingScreen:<version>",
-            "latest": "1.8.0-GTNH",
+            "latest": "1.8.1-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/BetterLoadingScreen",
             "versions": {
@@ -14010,6 +14050,10 @@
                 "1.8.0-GTNH": {
                     "name": "betterloadingscreen-1.8.0-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/BetterLoadingScreen/releases/download/1.8.0-GTNH/betterloadingscreen-1.8.0-GTNH.jar"
+                },
+                "1.8.1-GTNH": {
+                    "name": "betterloadingscreen-1.8.1-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/BetterLoadingScreen/releases/download/1.8.1-GTNH/betterloadingscreen-1.8.1-GTNH.jar"
                 }
             }
         },
@@ -19028,7 +19072,7 @@
         },
         "CodeChickenCore": {
             "id": "com.github.GTNewHorizons:CodeChickenCore:<version>",
-            "latest": "1.5.2",
+            "latest": "1.5.3",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/CodeChickenCore",
             "versions": {
@@ -19251,6 +19295,10 @@
                 "1.5.2": {
                     "name": "CodeChickenCore-1.5.2.jar",
                     "url": "https://github.com/GTNewHorizons/CodeChickenCore/releases/download/1.5.2/CodeChickenCore-1.5.2.jar"
+                },
+                "1.5.3": {
+                    "name": "CodeChickenCore-1.5.3.jar",
+                    "url": "https://github.com/GTNewHorizons/CodeChickenCore/releases/download/1.5.3/CodeChickenCore-1.5.3.jar"
                 }
             }
         },
@@ -26676,7 +26724,7 @@
         },
         "GT5-Unofficial": {
             "id": "com.github.GTNewHorizons:GT5-Unofficial:<version>",
-            "latest": "5.09.55.87",
+            "latest": "5.09.55.95-pre",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/GT5-Unofficial",
             "versions": {
@@ -38164,9 +38212,41 @@
                     "name": "gregtech-5.09.55.87.jar",
                     "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.87/gregtech-5.09.55.87.jar"
                 },
+                "5.09.55.88": {
+                    "name": "gregtech-5.09.55.88.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.88/gregtech-5.09.55.88.jar"
+                },
+                "5.09.55.89": {
+                    "name": "gregtech-5.09.55.89.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.89/gregtech-5.09.55.89.jar"
+                },
                 "5.09.55.9": {
                     "name": "gregtech-5.09.55.9.jar",
                     "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.9/gregtech-5.09.55.9.jar"
+                },
+                "5.09.55.90-pre": {
+                    "name": "gregtech-5.09.55.90-pre.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.90-pre/gregtech-5.09.55.90-pre.jar"
+                },
+                "5.09.55.91": {
+                    "name": "gregtech-5.09.55.91.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.91/gregtech-5.09.55.91.jar"
+                },
+                "5.09.55.92-pre": {
+                    "name": "gregtech-5.09.55.92-pre.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.92-pre/gregtech-5.09.55.92-pre.jar"
+                },
+                "5.09.55.93": {
+                    "name": "gregtech-5.09.55.93.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.93/gregtech-5.09.55.93.jar"
+                },
+                "5.09.55.94-pre": {
+                    "name": "gregtech-5.09.55.94-pre.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.94-pre/gregtech-5.09.55.94-pre.jar"
+                },
+                "5.09.55.95-pre": {
+                    "name": "gregtech-5.09.55.95-pre.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.95-pre/gregtech-5.09.55.95-pre.jar"
                 }
             }
         },
@@ -39388,7 +39468,7 @@
         },
         "GTNHLib": {
             "id": "com.github.GTNewHorizons:GTNHLib:<version>",
-            "latest": "0.12.20",
+            "latest": "0.12.21",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/GTNHLib",
             "versions": {
@@ -39795,6 +39875,10 @@
                 "0.12.20": {
                     "name": "gtnhlib-0.12.20.jar",
                     "url": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.20/gtnhlib-0.12.20.jar"
+                },
+                "0.12.21": {
+                    "name": "gtnhlib-0.12.21.jar",
+                    "url": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.21/gtnhlib-0.12.21.jar"
                 },
                 "0.12.3": {
                     "name": "gtnhlib-0.12.3.jar",
@@ -51501,7 +51585,7 @@
         },
         "LiquidLogged": {
             "id": "com.github.GTNewHorizons:LiquidLogged:<version>",
-            "latest": "0.3.0",
+            "latest": "0.3.1",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/LiquidLogged",
             "versions": {
@@ -51544,12 +51628,16 @@
                 "0.3.0": {
                     "name": "liquidlogged-0.3.0.jar",
                     "url": "https://github.com/GTNewHorizons/LiquidLogged/releases/download/0.3.0/liquidlogged-0.3.0.jar"
+                },
+                "0.3.1": {
+                    "name": "liquidlogged-0.3.1.jar",
+                    "url": "https://github.com/GTNewHorizons/LiquidLogged/releases/download/0.3.1/liquidlogged-0.3.1.jar"
                 }
             }
         },
         "LittleTiles": {
             "id": "com.github.GTNewHorizons:LittleTiles:<version>",
-            "latest": "1.7.15",
+            "latest": "1.7.16",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/LittleTiles",
             "versions": {
@@ -51952,6 +52040,10 @@
                 "1.7.15": {
                     "name": "littletiles-1.7.15.jar",
                     "url": "https://github.com/GTNewHorizons/LittleTiles/releases/download/1.7.15/littletiles-1.7.15.jar"
+                },
+                "1.7.16": {
+                    "name": "littletiles-1.7.16.jar",
+                    "url": "https://github.com/GTNewHorizons/LittleTiles/releases/download/1.7.16/littletiles-1.7.16.jar"
                 },
                 "1.7.2": {
                     "name": "littletiles-1.7.2.jar",
@@ -56833,7 +56925,7 @@
         },
         "NewHorizonsCoreMod": {
             "id": "com.github.GTNewHorizons:NewHorizonsCoreMod:<version>",
-            "latest": "2.10.26",
+            "latest": "2.10.29-pre",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod",
             "versions": {
@@ -58164,6 +58256,18 @@
                 "2.10.26": {
                     "name": "GTNewHorizonsCoreMod-2.10.26.jar",
                     "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.26/GTNewHorizonsCoreMod-2.10.26.jar"
+                },
+                "2.10.27-pre": {
+                    "name": "GTNewHorizonsCoreMod-2.10.27-pre.jar",
+                    "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.27-pre/GTNewHorizonsCoreMod-2.10.27-pre.jar"
+                },
+                "2.10.28": {
+                    "name": "GTNewHorizonsCoreMod-2.10.28.jar",
+                    "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.28/GTNewHorizonsCoreMod-2.10.28.jar"
+                },
+                "2.10.29-pre": {
+                    "name": "GTNewHorizonsCoreMod-2.10.29-pre.jar",
+                    "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.29-pre/GTNewHorizonsCoreMod-2.10.29-pre.jar"
                 },
                 "2.10.3": {
                     "name": "GTNewHorizonsCoreMod-2.10.3.jar",
@@ -62585,7 +62689,7 @@
         },
         "NotEnoughItems": {
             "id": "com.github.GTNewHorizons:NotEnoughItems:<version>",
-            "latest": "2.9.32-GTNH",
+            "latest": "2.9.35-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/NotEnoughItems",
             "versions": {
@@ -64764,6 +64868,18 @@
                 "2.9.32-GTNH": {
                     "name": "NotEnoughItems-2.9.32-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/NotEnoughItems/releases/download/2.9.32-GTNH/NotEnoughItems-2.9.32-GTNH.jar"
+                },
+                "2.9.33-GTNH": {
+                    "name": "NotEnoughItems-2.9.33-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/NotEnoughItems/releases/download/2.9.33-GTNH/NotEnoughItems-2.9.33-GTNH.jar"
+                },
+                "2.9.34-GTNH": {
+                    "name": "NotEnoughItems-2.9.34-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/NotEnoughItems/releases/download/2.9.34-GTNH/NotEnoughItems-2.9.34-GTNH.jar"
+                },
+                "2.9.35-GTNH": {
+                    "name": "NotEnoughItems-2.9.35-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/NotEnoughItems/releases/download/2.9.35-GTNH/NotEnoughItems-2.9.35-GTNH.jar"
                 },
                 "2.9.4-GTNH": {
                     "name": "NotEnoughItems-2.9.4-GTNH.jar",
@@ -68889,7 +69005,7 @@
         },
         "Salis-Arcana": {
             "id": "com.github.GTNewHorizons:Salis-Arcana:<version>",
-            "latest": "1.1.72-GTNH",
+            "latest": "1.1.74-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Salis-Arcana",
             "versions": {
@@ -69168,6 +69284,14 @@
                 "1.1.72-GTNH": {
                     "name": "salisarcana-1.1.72-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/Salis-Arcana/releases/download/1.1.72-GTNH/salisarcana-1.1.72-GTNH.jar"
+                },
+                "1.1.73-GTNH": {
+                    "name": "salisarcana-1.1.73-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/Salis-Arcana/releases/download/1.1.73-GTNH/salisarcana-1.1.73-GTNH.jar"
+                },
+                "1.1.74-GTNH": {
+                    "name": "salisarcana-1.1.74-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/Salis-Arcana/releases/download/1.1.74-GTNH/salisarcana-1.1.74-GTNH.jar"
                 },
                 "1.1.8-GTNH-pre": {
                     "name": "salisarcana-1.1.8-GTNH-pre.jar",
@@ -70509,7 +70633,7 @@
         },
         "SpecialMobs": {
             "id": "com.github.GTNewHorizons:SpecialMobs:<version>",
-            "latest": "3.8.2",
+            "latest": "3.8.3",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/SpecialMobs",
             "versions": {
@@ -70656,6 +70780,10 @@
                 "3.8.2": {
                     "name": "SpecialMobs-3.8.2.jar",
                     "url": "https://github.com/GTNewHorizons/SpecialMobs/releases/download/3.8.2/SpecialMobs-3.8.2.jar"
+                },
+                "3.8.3": {
+                    "name": "SpecialMobs-3.8.3.jar",
+                    "url": "https://github.com/GTNewHorizons/SpecialMobs/releases/download/3.8.3/SpecialMobs-3.8.3.jar"
                 }
             }
         },
@@ -74141,7 +74269,7 @@
         },
         "Tempora": {
             "id": "com.github.GTNewHorizons:Tempora:<version>",
-            "latest": "1.1.0",
+            "latest": "1.1.2",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Tempora",
             "versions": {
@@ -74164,6 +74292,14 @@
                 "1.1.0": {
                     "name": "tempora-1.1.0.jar",
                     "url": "https://github.com/GTNewHorizons/Tempora/releases/download/1.1.0/tempora-1.1.0.jar"
+                },
+                "1.1.1": {
+                    "name": "tempora-1.1.1.jar",
+                    "url": "https://github.com/GTNewHorizons/Tempora/releases/download/1.1.1/tempora-1.1.1.jar"
+                },
+                "1.1.2": {
+                    "name": "tempora-1.1.2.jar",
+                    "url": "https://github.com/GTNewHorizons/Tempora/releases/download/1.1.2/tempora-1.1.2.jar"
                 }
             }
         },
@@ -78415,6 +78551,30 @@
                 }
             }
         },
+        "UtilitiesInExcess": {
+            "id": "com.github.GTNewHorizons:UtilitiesInExcess:<version>",
+            "latest": "1.0.1",
+            "src": "GTNH",
+            "url": "https://github.com/GTNewHorizons/UtilitiesInExcess",
+            "versions": {
+                "1.0.0": {
+                    "name": "utilitiesinexcess-1.0.0.jar",
+                    "url": "https://github.com/GTNewHorizons/UtilitiesInExcess/releases/download/1.0.0/utilitiesinexcess-1.0.0.jar"
+                },
+                "1.0.0-alpha01": {
+                    "name": "utilitiesinexcess-1.0.0-alpha01.jar",
+                    "url": "https://github.com/GTNewHorizons/UtilitiesInExcess/releases/download/1.0.0-alpha01/utilitiesinexcess-1.0.0-alpha01.jar"
+                },
+                "1.0.0-alpha02": {
+                    "name": "utilitiesinexcess-1.0.0-alpha02.jar",
+                    "url": "https://github.com/GTNewHorizons/UtilitiesInExcess/releases/download/1.0.0-alpha02/utilitiesinexcess-1.0.0-alpha02.jar"
+                },
+                "1.0.1": {
+                    "name": "utilitiesinexcess-1.0.1.jar",
+                    "url": "https://github.com/GTNewHorizons/UtilitiesInExcess/releases/download/1.0.1/utilitiesinexcess-1.0.1.jar"
+                }
+            }
+        },
         "VendingMachine": {
             "id": "com.github.GTNewHorizons:VendingMachine:<version>",
             "latest": "1.0.0",
@@ -82242,7 +82402,7 @@
         },
         "lwjgl3ify": {
             "id": "com.github.GTNewHorizons:lwjgl3ify:<version>",
-            "latest": "3.1.1",
+            "latest": "3.1.2",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/lwjgl3ify",
             "versions": {
@@ -82961,6 +83121,10 @@
                 "3.1.1": {
                     "name": "lwjgl3ify-3.1.1.jar",
                     "url": "https://github.com/GTNewHorizons/lwjgl3ify/releases/download/3.1.1/lwjgl3ify-3.1.1.jar"
+                },
+                "3.1.2": {
+                    "name": "lwjgl3ify-3.1.2.jar",
+                    "url": "https://github.com/GTNewHorizons/lwjgl3ify/releases/download/3.1.2/lwjgl3ify-3.1.2.jar"
                 }
             }
         },
