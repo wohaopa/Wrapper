@@ -1,7 +1,7 @@
 {
     "config": {
         "GT-New-Horizons-Modpack": {
-            "latest": "2.10.0-nightly-2026-12-20-pre",
+            "latest": "2.10.0-nightly-2026-12-19-03",
             "url": "https://github.com/GTNewHorizons/GT-New-Horizons-Modpack",
             "versions": {
                 "2.1.2.3qf-test": {
@@ -6302,7 +6302,7 @@
         },
         "Angelica": {
             "id": "com.github.GTNewHorizons:Angelica:<version>",
-            "latest": "2.2.56",
+            "latest": "2.2.57",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Angelica",
             "versions": {
@@ -7393,6 +7393,10 @@
                 "2.2.56": {
                     "name": "angelica-2.2.56.jar",
                     "url": "https://github.com/GTNewHorizons/Angelica/releases/download/2.2.56/angelica-2.2.56.jar"
+                },
+                "2.2.57": {
+                    "name": "angelica-2.2.57.jar",
+                    "url": "https://github.com/GTNewHorizons/Angelica/releases/download/2.2.57/angelica-2.2.57.jar"
                 },
                 "2.2.6": {
                     "name": "angelica-2.2.6.jar",
@@ -26724,7 +26728,7 @@
         },
         "GT5-Unofficial": {
             "id": "com.github.GTNewHorizons:GT5-Unofficial:<version>",
-            "latest": "5.09.55.95-pre",
+            "latest": "5.09.55.97",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/GT5-Unofficial",
             "versions": {
@@ -38247,6 +38251,14 @@
                 "5.09.55.95-pre": {
                     "name": "gregtech-5.09.55.95-pre.jar",
                     "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.95-pre/gregtech-5.09.55.95-pre.jar"
+                },
+                "5.09.55.96": {
+                    "name": "gregtech-5.09.55.96.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.96/gregtech-5.09.55.96.jar"
+                },
+                "5.09.55.97": {
+                    "name": "gregtech-5.09.55.97.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.97/gregtech-5.09.55.97.jar"
                 }
             }
         },
@@ -53441,7 +53453,7 @@
         },
         "MatterManipulator": {
             "id": "com.github.GTNewHorizons:MatterManipulator:<version>",
-            "latest": "0.2.12-GTNH",
+            "latest": "0.2.13-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/MatterManipulator",
             "versions": {
@@ -53944,6 +53956,10 @@
                 "0.2.12-GTNH": {
                     "name": "matter-manipulator-0.2.12-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/MatterManipulator/releases/download/0.2.12-GTNH/matter-manipulator-0.2.12-GTNH.jar"
+                },
+                "0.2.13-GTNH": {
+                    "name": "matter-manipulator-0.2.13-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/MatterManipulator/releases/download/0.2.13-GTNH/matter-manipulator-0.2.13-GTNH.jar"
                 },
                 "0.2.2-GTNH": {
                     "name": "matter-manipulator-0.2.2-GTNH.jar",
@@ -56925,7 +56941,7 @@
         },
         "NewHorizonsCoreMod": {
             "id": "com.github.GTNewHorizons:NewHorizonsCoreMod:<version>",
-            "latest": "2.10.29-pre",
+            "latest": "2.10.28",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod",
             "versions": {
@@ -78553,7 +78569,7 @@
         },
         "UtilitiesInExcess": {
             "id": "com.github.GTNewHorizons:UtilitiesInExcess:<version>",
-            "latest": "1.0.1",
+            "latest": "1.0.2",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/UtilitiesInExcess",
             "versions": {
@@ -78572,6 +78588,10 @@
                 "1.0.1": {
                     "name": "utilitiesinexcess-1.0.1.jar",
                     "url": "https://github.com/GTNewHorizons/UtilitiesInExcess/releases/download/1.0.1/utilitiesinexcess-1.0.1.jar"
+                },
+                "1.0.2": {
+                    "name": "utilitiesinexcess-1.0.2.jar",
+                    "url": "https://github.com/GTNewHorizons/UtilitiesInExcess/releases/download/1.0.2/utilitiesinexcess-1.0.2.jar"
                 }
             }
         },
