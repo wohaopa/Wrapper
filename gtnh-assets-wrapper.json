@@ -6302,7 +6302,7 @@
         },
         "Angelica": {
             "id": "com.github.GTNewHorizons:Angelica:<version>",
-            "latest": "2.2.57",
+            "latest": "2.2.59",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Angelica",
             "versions": {
@@ -7398,6 +7398,14 @@
                     "name": "angelica-2.2.57.jar",
                     "url": "https://github.com/GTNewHorizons/Angelica/releases/download/2.2.57/angelica-2.2.57.jar"
                 },
+                "2.2.58": {
+                    "name": "angelica-2.2.58.jar",
+                    "url": "https://github.com/GTNewHorizons/Angelica/releases/download/2.2.58/angelica-2.2.58.jar"
+                },
+                "2.2.59": {
+                    "name": "angelica-2.2.59.jar",
+                    "url": "https://github.com/GTNewHorizons/Angelica/releases/download/2.2.59/angelica-2.2.59.jar"
+                },
                 "2.2.6": {
                     "name": "angelica-2.2.6.jar",
                     "url": "https://github.com/GTNewHorizons/Angelica/releases/download/2.2.6/angelica-2.2.6.jar"
@@ -7658,7 +7666,7 @@
         },
         "Applied-Energistics-2-NH": {
             "id": "com.github.GTNewHorizons:Applied-Energistics-2-NH:<version>",
-            "latest": "1.0.28",
+            "latest": "1.0.29",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH",
             "versions": {
@@ -7749,6 +7757,10 @@
                 "1.0.28": {
                     "name": "appliedenergistics2-1.0.28.jar",
                     "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH/releases/download/1.0.28/appliedenergistics2-1.0.28.jar"
+                },
+                "1.0.29": {
+                    "name": "appliedenergistics2-1.0.29.jar",
+                    "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-NH/releases/download/1.0.29/appliedenergistics2-1.0.29.jar"
                 },
                 "1.0.3": {
                     "name": "appliedenergistics2-1.0.3.jar",
@@ -12022,7 +12034,7 @@
         },
         "AspectRecipeIndex": {
             "id": "com.github.GTNewHorizons:AspectRecipeIndex:<version>",
-            "latest": "1.2.11",
+            "latest": "1.2.12",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/AspectRecipeIndex",
             "versions": {
@@ -12145,6 +12157,10 @@
                 "1.2.11": {
                     "name": "aspectrecipeindex-1.2.11.jar",
                     "url": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.2.11/aspectrecipeindex-1.2.11.jar"
+                },
+                "1.2.12": {
+                    "name": "aspectrecipeindex-1.2.12.jar",
+                    "url": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.2.12/aspectrecipeindex-1.2.12.jar"
                 },
                 "1.2.2": {
                     "name": "aspectrecipeindex-1.2.2.jar",
@@ -19572,7 +19588,7 @@
         },
         "Controlling": {
             "id": "com.github.GTNewHorizons:Controlling:<version>",
-            "latest": "2.2.4",
+            "latest": "2.2.5",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Controlling",
             "versions": {
@@ -19663,6 +19679,10 @@
                 "2.2.4": {
                     "name": "controlling-2.2.4.jar",
                     "url": "https://github.com/GTNewHorizons/Controlling/releases/download/2.2.4/controlling-2.2.4.jar"
+                },
+                "2.2.5": {
+                    "name": "controlling-2.2.5.jar",
+                    "url": "https://github.com/GTNewHorizons/Controlling/releases/download/2.2.5/controlling-2.2.5.jar"
                 }
             }
         },
@@ -26240,7 +26260,7 @@
         },
         "ForgeMultipart": {
             "id": "com.github.GTNewHorizons:ForgeMultipart:<version>",
-            "latest": "2.0.1",
+            "latest": "2.0.3",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/ForgeMultipart",
             "versions": {
@@ -26455,6 +26475,14 @@
                 "2.0.1": {
                     "name": "ForgeMultipart-2.0.1.jar",
                     "url": "https://github.com/GTNewHorizons/ForgeMultipart/releases/download/2.0.1/ForgeMultipart-2.0.1.jar"
+                },
+                "2.0.2": {
+                    "name": "ForgeMultipart-2.0.2.jar",
+                    "url": "https://github.com/GTNewHorizons/ForgeMultipart/releases/download/2.0.2/ForgeMultipart-2.0.2.jar"
+                },
+                "2.0.3": {
+                    "name": "ForgeMultipart-2.0.3.jar",
+                    "url": "https://github.com/GTNewHorizons/ForgeMultipart/releases/download/2.0.3/ForgeMultipart-2.0.3.jar"
                 }
             }
         },
@@ -26728,7 +26756,7 @@
         },
         "GT5-Unofficial": {
             "id": "com.github.GTNewHorizons:GT5-Unofficial:<version>",
-            "latest": "5.09.55.97",
+            "latest": "5.09.55.98",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/GT5-Unofficial",
             "versions": {
@@ -38259,6 +38287,10 @@
                 "5.09.55.97": {
                     "name": "gregtech-5.09.55.97.jar",
                     "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.97/gregtech-5.09.55.97.jar"
+                },
+                "5.09.55.98": {
+                    "name": "gregtech-5.09.55.98.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.98/gregtech-5.09.55.98.jar"
                 }
             }
         },
@@ -56941,7 +56973,7 @@
         },
         "NewHorizonsCoreMod": {
             "id": "com.github.GTNewHorizons:NewHorizonsCoreMod:<version>",
-            "latest": "2.10.28",
+            "latest": "2.10.30",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod",
             "versions": {
@@ -58288,6 +58320,10 @@
                 "2.10.3": {
                     "name": "GTNewHorizonsCoreMod-2.10.3.jar",
                     "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.3/GTNewHorizonsCoreMod-2.10.3.jar"
+                },
+                "2.10.30": {
+                    "name": "GTNewHorizonsCoreMod-2.10.30.jar",
+                    "url": "https://github.com/GTNewHorizons/NewHorizonsCoreMod/releases/download/2.10.30/GTNewHorizonsCoreMod-2.10.30.jar"
                 },
                 "2.10.4": {
                     "name": "GTNewHorizonsCoreMod-2.10.4.jar",
@@ -65653,7 +65689,7 @@
         },
         "OpenComputers": {
             "id": "com.github.GTNewHorizons:OpenComputers:<version>",
-            "latest": "1.13.5-GTNH",
+            "latest": "1.13.6-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/OpenComputers",
             "versions": {
@@ -66172,6 +66208,10 @@
                 "1.13.5-GTNH": {
                     "name": "OpenComputers-1.13.5-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/OpenComputers/releases/download/1.13.5-GTNH/OpenComputers-1.13.5-GTNH.jar"
+                },
+                "1.13.6-GTNH": {
+                    "name": "OpenComputers-1.13.6-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/OpenComputers/releases/download/1.13.6-GTNH/OpenComputers-1.13.6-GTNH.jar"
                 },
                 "1.7.4.1": {
                     "name": "OpenComputers-MC1.7.10-1.7.4.1-universal.jar",
@@ -69321,7 +69361,7 @@
         },
         "Schematica": {
             "id": "com.github.GTNewHorizons:Schematica:<version>",
-            "latest": "1.13.4-GTNH",
+            "latest": "1.13.5-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Schematica",
             "versions": {
@@ -69408,6 +69448,10 @@
                 "1.13.4-GTNH": {
                     "name": "Schematica-1.13.4-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/Schematica/releases/download/1.13.4-GTNH/Schematica-1.13.4-GTNH.jar"
+                },
+                "1.13.5-GTNH": {
+                    "name": "Schematica-1.13.5-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/Schematica/releases/download/1.13.5-GTNH/Schematica-1.13.5-GTNH.jar"
                 },
                 "1.8.0-GTNH": {
                     "name": "Schematica-1.7.10-1.8.0-GTNH.jar",
@@ -78569,7 +78613,7 @@
         },
         "UtilitiesInExcess": {
             "id": "com.github.GTNewHorizons:UtilitiesInExcess:<version>",
-            "latest": "1.0.2",
+            "latest": "1.0.3",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/UtilitiesInExcess",
             "versions": {
@@ -78592,6 +78636,10 @@
                 "1.0.2": {
                     "name": "utilitiesinexcess-1.0.2.jar",
                     "url": "https://github.com/GTNewHorizons/UtilitiesInExcess/releases/download/1.0.2/utilitiesinexcess-1.0.2.jar"
+                },
+                "1.0.3": {
+                    "name": "utilitiesinexcess-1.0.3.jar",
+                    "url": "https://github.com/GTNewHorizons/UtilitiesInExcess/releases/download/1.0.3/utilitiesinexcess-1.0.3.jar"
                 }
             }
         },
