@@ -1,7 +1,7 @@
 {
     "config": {
         "GT-New-Horizons-Modpack": {
-            "latest": "2.10.0-nightly-2026-12-19-03",
+            "latest": "2.10.0-nightly-2026-12-21",
             "url": "https://github.com/GTNewHorizons/GT-New-Horizons-Modpack",
             "versions": {
                 "2.1.2.3qf-test": {
@@ -271,6 +271,10 @@
                 "2.10.0-nightly-2026-12-20-pre": {
                     "name": "2.10.0-nightly-2026-12-20-pre.zip",
                     "url": "https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/releases/download/2.10.0-nightly-2026-12-20-pre/2.10.0-nightly-2026-12-20-pre.zip"
+                },
+                "2.10.0-nightly-2026-12-21": {
+                    "name": "2.10.0-nightly-2026-12-21.zip",
+                    "url": "https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/releases/download/2.10.0-nightly-2026-12-21/2.10.0-nightly-2026-12-21.zip"
                 },
                 "2.2.0.0": {
                     "name": "2.2.0.0.zip",
@@ -5938,7 +5942,7 @@
         },
         "AkashicTome": {
             "id": "com.github.GTNewHorizons:AkashicTome:<version>",
-            "latest": "1.3.1",
+            "latest": "1.3.2",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/AkashicTome",
             "versions": {
@@ -6033,6 +6037,10 @@
                 "1.3.1": {
                     "name": "akashictome-1.3.1.jar",
                     "url": "https://github.com/GTNewHorizons/AkashicTome/releases/download/1.3.1/akashictome-1.3.1.jar"
+                },
+                "1.3.2": {
+                    "name": "akashictome-1.3.2.jar",
+                    "url": "https://github.com/GTNewHorizons/AkashicTome/releases/download/1.3.2/akashictome-1.3.2.jar"
                 }
             }
         },
@@ -6302,7 +6310,7 @@
         },
         "Angelica": {
             "id": "com.github.GTNewHorizons:Angelica:<version>",
-            "latest": "2.2.59",
+            "latest": "2.2.60",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Angelica",
             "versions": {
@@ -7409,6 +7417,10 @@
                 "2.2.6": {
                     "name": "angelica-2.2.6.jar",
                     "url": "https://github.com/GTNewHorizons/Angelica/releases/download/2.2.6/angelica-2.2.6.jar"
+                },
+                "2.2.60": {
+                    "name": "angelica-2.2.60.jar",
+                    "url": "https://github.com/GTNewHorizons/Angelica/releases/download/2.2.60/angelica-2.2.60.jar"
                 },
                 "2.2.7": {
                     "name": "angelica-2.2.7.jar",
@@ -12034,7 +12046,7 @@
         },
         "AspectRecipeIndex": {
             "id": "com.github.GTNewHorizons:AspectRecipeIndex:<version>",
-            "latest": "1.2.12",
+            "latest": "1.3.0",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/AspectRecipeIndex",
             "versions": {
@@ -12193,6 +12205,10 @@
                 "1.2.9": {
                     "name": "aspectrecipeindex-1.2.9.jar",
                     "url": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.2.9/aspectrecipeindex-1.2.9.jar"
+                },
+                "1.3.0": {
+                    "name": "aspectrecipeindex-1.3.0.jar",
+                    "url": "https://github.com/GTNewHorizons/AspectRecipeIndex/releases/download/1.3.0/aspectrecipeindex-1.3.0.jar"
                 }
             }
         },
@@ -19836,7 +19852,7 @@
         },
         "CoreTweaks": {
             "id": "com.github.GTNewHorizons:CoreTweaks:<version>",
-            "latest": "0.3.6.1-GTNH",
+            "latest": "0.3.7-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/CoreTweaks",
             "versions": {
@@ -19911,6 +19927,10 @@
                 "0.3.6.1-GTNH": {
                     "name": "coretweaks-0.3.6.1-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/CoreTweaks/releases/download/0.3.6.1-GTNH/coretweaks-0.3.6.1-GTNH.jar"
+                },
+                "0.3.7-GTNH": {
+                    "name": "coretweaks-0.3.7-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/CoreTweaks/releases/download/0.3.7-GTNH/coretweaks-0.3.7-GTNH.jar"
                 }
             }
         },
@@ -26756,7 +26776,7 @@
         },
         "GT5-Unofficial": {
             "id": "com.github.GTNewHorizons:GT5-Unofficial:<version>",
-            "latest": "5.09.55.98",
+            "latest": "5.09.55.99",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/GT5-Unofficial",
             "versions": {
@@ -38291,6 +38311,10 @@
                 "5.09.55.98": {
                     "name": "gregtech-5.09.55.98.jar",
                     "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.98/gregtech-5.09.55.98.jar"
+                },
+                "5.09.55.99": {
+                    "name": "gregtech-5.09.55.99.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.99/gregtech-5.09.55.99.jar"
                 }
             }
         },
@@ -45833,7 +45857,7 @@
         },
         "Hodgepodge": {
             "id": "com.github.GTNewHorizons:Hodgepodge:<version>",
-            "latest": "2.8.28",
+            "latest": "2.8.31",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Hodgepodge",
             "versions": {
@@ -48524,6 +48548,14 @@
                 "2.8.3": {
                     "name": "hodgepodge-2.8.3.jar",
                     "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.3/hodgepodge-2.8.3.jar"
+                },
+                "2.8.30": {
+                    "name": "hodgepodge-2.8.30.jar",
+                    "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.30/hodgepodge-2.8.30.jar"
+                },
+                "2.8.31": {
+                    "name": "hodgepodge-2.8.31.jar",
+                    "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.31/hodgepodge-2.8.31.jar"
                 },
                 "2.8.4": {
                     "name": "hodgepodge-2.8.4.jar",
@@ -53485,7 +53517,7 @@
         },
         "MatterManipulator": {
             "id": "com.github.GTNewHorizons:MatterManipulator:<version>",
-            "latest": "0.2.13-GTNH",
+            "latest": "0.2.14-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/MatterManipulator",
             "versions": {
@@ -53992,6 +54024,10 @@
                 "0.2.13-GTNH": {
                     "name": "matter-manipulator-0.2.13-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/MatterManipulator/releases/download/0.2.13-GTNH/matter-manipulator-0.2.13-GTNH.jar"
+                },
+                "0.2.14-GTNH": {
+                    "name": "matter-manipulator-0.2.14-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/MatterManipulator/releases/download/0.2.14-GTNH/matter-manipulator-0.2.14-GTNH.jar"
                 },
                 "0.2.2-GTNH": {
                     "name": "matter-manipulator-0.2.2-GTNH.jar",
@@ -56889,7 +56925,7 @@
         },
         "Nei-Recipe-Panels": {
             "id": "com.github.GTNewHorizons:Nei-Recipe-Panels:<version>",
-            "latest": "1.0.3",
+            "latest": "1.0.4",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Nei-Recipe-Panels",
             "versions": {
@@ -56912,6 +56948,10 @@
                 "1.0.3": {
                     "name": "nei-recipe-panels-1.0.3.jar",
                     "url": "https://github.com/GTNewHorizons/Nei-Recipe-Panels/releases/download/1.0.3/nei-recipe-panels-1.0.3.jar"
+                },
+                "1.0.4": {
+                    "name": "nei-recipe-panels-1.0.4.jar",
+                    "url": "https://github.com/GTNewHorizons/Nei-Recipe-Panels/releases/download/1.0.4/nei-recipe-panels-1.0.4.jar"
                 }
             }
         },
@@ -79229,7 +79269,7 @@
         },
         "VisualProspecting": {
             "id": "com.github.GTNewHorizons:VisualProspecting:<version>",
-            "latest": "1.6.0",
+            "latest": "1.6.1",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/VisualProspecting",
             "versions": {
@@ -79716,6 +79756,10 @@
                 "1.6.0": {
                     "name": "visualprospecting-1.6.0.jar",
                     "url": "https://github.com/GTNewHorizons/VisualProspecting/releases/download/1.6.0/visualprospecting-1.6.0.jar"
+                },
+                "1.6.1": {
+                    "name": "visualprospecting-1.6.1.jar",
+                    "url": "https://github.com/GTNewHorizons/VisualProspecting/releases/download/1.6.1/visualprospecting-1.6.1.jar"
                 }
             }
         },
