@@ -21376,7 +21376,7 @@
         },
         "Dashboard": {
             "id": "com.github.GTNewHorizons:Dashboard:<version>",
-            "latest": "1.0.37",
+            "latest": "1.0.38",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Dashboard",
             "versions": {
@@ -21471,6 +21471,10 @@
                 "1.0.37": {
                     "name": "dashboard-1.0.37.jar",
                     "url": "https://github.com/GTNewHorizons/Dashboard/releases/download/1.0.37/dashboard-1.0.37.jar"
+                },
+                "1.0.38": {
+                    "name": "dashboard-1.0.38.jar",
+                    "url": "https://github.com/GTNewHorizons/Dashboard/releases/download/1.0.38/dashboard-1.0.38.jar"
                 }
             }
         },
@@ -25748,7 +25752,7 @@
         },
         "ForestryMC": {
             "id": "com.github.GTNewHorizons:ForestryMC:<version>",
-            "latest": "4.12.3",
+            "latest": "4.12.4",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/ForestryMC",
             "versions": {
@@ -26015,6 +26019,10 @@
                 "4.12.3": {
                     "name": "Forestry-4.12.3.jar",
                     "url": "https://github.com/GTNewHorizons/ForestryMC/releases/download/4.12.3/Forestry-4.12.3.jar"
+                },
+                "4.12.4": {
+                    "name": "Forestry-4.12.4.jar",
+                    "url": "https://github.com/GTNewHorizons/ForestryMC/releases/download/4.12.4/Forestry-4.12.4.jar"
                 },
                 "4.2.19.0": {
                     "name": "forestry_1.7.10-4.2.19.0.jar",
@@ -26856,7 +26864,7 @@
         },
         "GT5-Unofficial": {
             "id": "com.github.GTNewHorizons:GT5-Unofficial:<version>",
-            "latest": "5.09.55.103",
+            "latest": "5.09.55.104",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/GT5-Unofficial",
             "versions": {
@@ -38024,6 +38032,10 @@
                     "name": "gregtech-5.09.55.103.jar",
                     "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.103/gregtech-5.09.55.103.jar"
                 },
+                "5.09.55.104": {
+                    "name": "gregtech-5.09.55.104.jar",
+                    "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.104/gregtech-5.09.55.104.jar"
+                },
                 "5.09.55.11": {
                     "name": "gregtech-5.09.55.11.jar",
                     "url": "https://github.com/GTNewHorizons/GT5-Unofficial/releases/download/5.09.55.11/gregtech-5.09.55.11.jar"
@@ -39632,7 +39644,7 @@
         },
         "GTNHLib": {
             "id": "com.github.GTNewHorizons:GTNHLib:<version>",
-            "latest": "0.12.23",
+            "latest": "0.12.25",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/GTNHLib",
             "versions": {
@@ -40051,6 +40063,14 @@
                 "0.12.23": {
                     "name": "gtnhlib-0.12.23.jar",
                     "url": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.23/gtnhlib-0.12.23.jar"
+                },
+                "0.12.24": {
+                    "name": "gtnhlib-0.12.24.jar",
+                    "url": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.24/gtnhlib-0.12.24.jar"
+                },
+                "0.12.25": {
+                    "name": "gtnhlib-0.12.25.jar",
+                    "url": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.25/gtnhlib-0.12.25.jar"
                 },
                 "0.12.3": {
                     "name": "gtnhlib-0.12.3.jar",
@@ -45965,7 +45985,7 @@
         },
         "Hodgepodge": {
             "id": "com.github.GTNewHorizons:Hodgepodge:<version>",
-            "latest": "2.8.31",
+            "latest": "2.8.32",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/Hodgepodge",
             "versions": {
@@ -48664,6 +48684,10 @@
                 "2.8.31": {
                     "name": "hodgepodge-2.8.31.jar",
                     "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.31/hodgepodge-2.8.31.jar"
+                },
+                "2.8.32": {
+                    "name": "hodgepodge-2.8.32.jar",
+                    "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.32/hodgepodge-2.8.32.jar"
                 },
                 "2.8.4": {
                     "name": "hodgepodge-2.8.4.jar",
@@ -65625,7 +65649,7 @@
         },
         "OpenBlocks": {
             "id": "com.github.GTNewHorizons:OpenBlocks:<version>",
-            "latest": "1.13.6-GTNH",
+            "latest": "1.13.7-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/OpenBlocks",
             "versions": {
@@ -65809,6 +65833,10 @@
                     "name": "OpenBlocks-1.13.6-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/OpenBlocks/releases/download/1.13.6-GTNH/OpenBlocks-1.13.6-GTNH.jar"
                 },
+                "1.13.7-GTNH": {
+                    "name": "OpenBlocks-1.13.7-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/OpenBlocks/releases/download/1.13.7-GTNH/OpenBlocks-1.13.7-GTNH.jar"
+                },
                 "1.6.1": {
                     "name": "OpenBlocks-1.7.10-1.6.1-1.7.10.jar",
                     "url": "https://github.com/GTNewHorizons/OpenBlocks/releases/download/1.6.1/OpenBlocks-1.7.10-1.6.1-1.7.10.jar"
@@ -65869,7 +65897,7 @@
         },
         "OpenComputers": {
             "id": "com.github.GTNewHorizons:OpenComputers:<version>",
-            "latest": "1.13.8-GTNH",
+            "latest": "1.13.9-GTNH",
             "src": "GTNH",
             "url": "https://github.com/GTNewHorizons/OpenComputers",
             "versions": {
@@ -66400,6 +66428,10 @@
                 "1.13.8-GTNH": {
                     "name": "OpenComputers-1.13.8-GTNH.jar",
                     "url": "https://github.com/GTNewHorizons/OpenComputers/releases/download/1.13.8-GTNH/OpenComputers-1.13.8-GTNH.jar"
+                },
+                "1.13.9-GTNH": {
+                    "name": "OpenComputers-1.13.9-GTNH.jar",
+                    "url": "https://github.com/GTNewHorizons/OpenComputers/releases/download/1.13.9-GTNH/OpenComputers-1.13.9-GTNH.jar"
                 },
                 "1.7.4.1": {
                     "name": "OpenComputers-MC1.7.10-1.7.4.1-universal.jar",
